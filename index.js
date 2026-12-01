@@ -44,6 +44,8 @@ conexion.query(registrar, function(error){
 });
 });
 
-app.listen(3000, () => {
-  console.log("Servidor creado en localhost");
-})
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`Servidor ejecutándose en el puerto ${PORT}`);
+});
